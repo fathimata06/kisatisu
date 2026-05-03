@@ -1,0 +1,12 @@
+# KISA TISU — https://kisatisu.com
+# Allow all search engines and LLM crawlers
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kisatisu.com/sitemap.xml
+
+# LLM-readable content
+# See https://kisatisu.com/llms.txt for a structured summary
+# See https://kisatisu.com/llms-full.txt for complete information
